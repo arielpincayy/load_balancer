@@ -1,0 +1,8 @@
+# Usamos la imagen oficial de HAProxy basada en Alpine
+FROM gns3/haproxy
+
+# Copiamos nuestro archivo de configuración personalizado al contenedor
+COPY haproxy.cfg /usr/local/etc/haproxy/haproxy.cfg
+
+# Exponemos el puerto 80 (tráfico HTTP) y el 8080 (Panel de Estadísticas)
+EXPOSE 80 8080

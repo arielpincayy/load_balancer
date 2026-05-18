@@ -1,0 +1,21 @@
+May 18 21:03:31.558 HYPERVISOR: Release 0.2.23-amd64/Linux (tag 2023010200)
+May 18 21:03:31.558 HYPERVISOR: Started on IP = 127.0.0.1, TCP port = 45063.
+May 18 21:03:31.560 HYPERVISOR: exec_cmd: hypervisor version 
+May 18 21:03:31.560 HYPERVISOR: exec_cmd: hypervisor working_dir /home/ariel/GNS3/projects/load_balacner/project-files/dynamips 
+May 18 21:03:31.560 GENERAL: working_dir=/home/ariel/GNS3/projects/load_balacner/project-files/dynamips
+May 18 21:03:31.560 HYPERVISOR: exec_cmd: ethsw create Switch1 
+May 18 21:03:31.686 HYPERVISOR: exec_cmd: nio create_udp udp-fa992007-b5e9-4eaa-a799-0275c9211450 10001 127.0.0.1 10000 
+May 18 21:03:31.686 HYPERVISOR: exec_cmd: ethsw add_nio Switch1 udp-fa992007-b5e9-4eaa-a799-0275c9211450 
+May 18 21:03:31.696 HYPERVISOR: exec_cmd: ethsw set_access_port Switch1 udp-fa992007-b5e9-4eaa-a799-0275c9211450 1 
+May 18 21:03:31.729 HYPERVISOR: exec_cmd: nio create_udp udp-65666692-e05a-4a3f-83b0-6bbb59775432 10003 127.0.0.1 10002 
+May 18 21:03:31.729 HYPERVISOR: exec_cmd: ethsw add_nio Switch1 udp-65666692-e05a-4a3f-83b0-6bbb59775432 
+May 18 21:03:31.736 HYPERVISOR: exec_cmd: ethsw set_access_port Switch1 udp-65666692-e05a-4a3f-83b0-6bbb59775432 1 
+May 18 21:03:31.761 HYPERVISOR: exec_cmd: nio create_udp udp-2217970a-1541-4d69-8866-0cd1a3f47bbc 10004 127.0.0.1 10005 
+May 18 21:03:31.762 HYPERVISOR: exec_cmd: ethsw add_nio Switch1 udp-2217970a-1541-4d69-8866-0cd1a3f47bbc 
+May 18 21:03:31.776 HYPERVISOR: exec_cmd: ethsw set_access_port Switch1 udp-2217970a-1541-4d69-8866-0cd1a3f47bbc 1 
+May 18 21:03:31.812 HYPERVISOR: exec_cmd: nio create_udp udp-dc8197ab-1e0c-41af-8404-010bae13f659 10007 127.0.0.1 10006 
+May 18 21:03:31.813 HYPERVISOR: exec_cmd: ethsw add_nio Switch1 udp-dc8197ab-1e0c-41af-8404-010bae13f659 
+May 18 21:03:31.817 HYPERVISOR: exec_cmd: ethsw set_access_port Switch1 udp-dc8197ab-1e0c-41af-8404-010bae13f659 1 
+May 18 21:03:31.843 HYPERVISOR: exec_cmd: nio create_udp udp-390e115e-dd36-49bc-a2e1-69c868521c5d 10008 127.0.0.1 10009 
+May 18 21:03:31.843 HYPERVISOR: exec_cmd: ethsw add_nio Switch1 udp-390e115e-dd36-49bc-a2e1-69c868521c5d 
+May 18 21:03:31.857 HYPERVISOR: exec_cmd: ethsw set_access_port Switch1 udp-390e115e-dd36-49bc-a2e1-69c868521c5d 1 

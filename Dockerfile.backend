@@ -1,0 +1,13 @@
+# Usamos la imagen oficial de Nginx basada en Alpine por ser ligera
+FROM nginx:alpine
+
+# Eliminamos la página por defecto de Nginx
+RUN rm /usr/share/nginx/html/index.html
+
+# Copiaremos un script de inicio para inyectar el nombre del nodo dinámicamente
+COPY entrypoint.sh /entrypoint.sh
+RUN chmod +x /entrypoint.sh
+
+EXPOSE 80
+
+ENTRYPOINT ["/entrypoint.sh"]
